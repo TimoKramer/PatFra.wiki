@@ -1,7 +1,8 @@
 ## Tutorials, HowTos etc...
-http://gamedevelopment.tutsplus.com/
-http://www.gamedev.net/page/index.html
-http://www-cs-students.stanford.edu/~amitp/gameprog.html
+* http://gamedevelopment.tutsplus.com/
+* http://www.gamedev.net/page/index.html
+* http://www-cs-students.stanford.edu/~amitp/gameprog.html
+* https://github.com/libgdx/libgdx/wiki
 
 ## Entwurf Teilbereiche
 Menus:
