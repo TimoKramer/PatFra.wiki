@@ -1,0 +1,39 @@
+## Tutorials, HowTos etc...
+http://gamedevelopment.tutsplus.com/
+http://www.gamedev.net/page/index.html
+http://www-cs-students.stanford.edu/~amitp/gameprog.html
+
+## Entwurf Teilbereiche
+Menus:
+- Startmenu
+- Levelauswahl
+- Highscore
+- Settings
+- Pause Screen
+- Loadingscreen
+
+Levelaufbau:
+
+- Datenstruktur (Tile Map, Isometrische Tile Map)
+- Laden des Levels
+- Objekte innerhalb des Levels (Hindernisse, passierbare und nicht passierbare Objekte etc.)
+
+
+Spielercharakter:
+
+- Steuerung
+- Interaktion mit Levelobjekten
+
+Nicht Spielercharakter:
+
+- simple KI (bewegen, schießen, reaktion bei treffer)
+
+Rendering:
+
+- Level, Spieler etc. anzeigen
+- Animationen (Sprite Sheet Animationen)
+
+Ressourcenverwaltung:
+
+- laden von Assets (Grafiken, Sounds)
+- Zugriff
