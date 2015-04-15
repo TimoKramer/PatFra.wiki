@@ -37,7 +37,7 @@ Rendering:
 Sound:
 
 - Backgroundmelodie
-- Sound bei bestimmten Ereignissen (Zeitung trifft Briefkasten, Spieler fährt gegen Hinderniss etc.)
+- Sound bei bestimmten Ereignissen (Zeitung trifft Briefkasten, Spieler fährt gegen Hindernis etc.)
 
 Ressourcenverwaltung:
 
