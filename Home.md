@@ -4,6 +4,10 @@
 * http://www-cs-students.stanford.edu/~amitp/gameprog.html
 * https://github.com/libgdx/libgdx/wiki
 
+## Markdown ODT
+* https://jbt.github.io/markdown-editor
+* http://writers.stackexchange.com/questions/9056/from-markdown-to-odt-and-vice-versa-a-possible-distraction-free-writing-workfl
+
 ## Entwurf Teilbereiche
 Menus:
 - Startmenu
