@@ -34,6 +34,11 @@ Rendering:
 - Level, Spieler etc. anzeigen
 - Animationen (Sprite Sheet Animationen)
 
+Sound:
+
+- Backgroundmelodie
+- Sound bei bestimmten Ereignissen (Zeitung trifft Briefkasten, Spieler fährt gegen Hinderniss etc.)
+
 Ressourcenverwaltung:
 
 - laden von Assets (Grafiken, Sounds)
