@@ -9,6 +9,9 @@
 * http://dillinger.io/
 * http://writers.stackexchange.com/questions/9056/from-markdown-to-odt-and-vice-versa-a-possible-distraction-free-writing-workfl
 
+## Export Issues und Milestones to csv
+* http://www.fullo.net/blog/2012/06/25/export-github-issues-as-csv-with-v3-api/
+
 ## Entwurf Teilbereiche
 Menus:
 - Startmenu
