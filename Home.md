@@ -4,6 +4,11 @@
 * http://www-cs-students.stanford.edu/~amitp/gameprog.html
 * https://github.com/libgdx/libgdx/wiki
 
+##Assets
+* http://opengameart.org/
+* http://www.newgrounds.com/
+* http://www.freesound.org/
+
 ## Markdown ODT
 * https://jbt.github.io/markdown-editor
 * http://dillinger.io/
