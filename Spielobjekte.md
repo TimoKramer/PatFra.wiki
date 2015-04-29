@@ -4,7 +4,7 @@
 * Zeitung
 * Zeitungsstapel
 * Briefkasten
-* Häuser
+* Häuser http://www.deviantart.com/morelikethis/136900353
 
 ## Hindernisse:
 
