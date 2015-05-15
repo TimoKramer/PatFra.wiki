@@ -8,3 +8,6 @@
 
 weitere wie Multithreading, verteilte Systeme, graphische Ausgaben (3D) sind wünschenswert      (2d Ausgabe)
 
+## Entwurfsmuster
+* EventListener ('PlayerStatsListener')
+* Singleton ('PlayerStats')
