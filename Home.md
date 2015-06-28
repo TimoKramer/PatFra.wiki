@@ -8,6 +8,7 @@
 * http://opengameart.org/
 * http://www.newgrounds.com/
 * http://www.freesound.org/
+* http://soundbible.com
 
 ## Markdown ODT
 * https://jbt.github.io/markdown-editor
@@ -56,6 +57,3 @@ Ressourcenverwaltung:
 
 - laden von Assets (Grafiken, Sounds)
 - Zugriff
-
-##Sounds
-soundbible.com
