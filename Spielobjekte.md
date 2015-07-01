@@ -13,7 +13,7 @@
 * offener Gulli
 * Baustelle
 * Bank
-* parkendes Auto
+* parkendes Auto  http://opengameart.org/content/basic-topdown-view-car
 
 ###dynamisch  (optional)
 
