@@ -4,7 +4,7 @@
 * Zeitung
 * Zeitungsstapel
 * Briefkasten
-* Häuser http://www.deviantart.com/morelikethis/136900353
+* Häuser http://www.deviantart.com/art/Pallet-town-tiles-157214973
 
 ## Hindernisse:
 
