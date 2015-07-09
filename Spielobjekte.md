@@ -10,13 +10,9 @@
 
 ### statisch
 
-* offener Gulli
 * Baustelle
 * Bank
 * parkendes Auto  http://opengameart.org/content/basic-topdown-view-car
 
-###dynamisch  (optional)
 
-* fahrendes Auto
-* Hund
 
